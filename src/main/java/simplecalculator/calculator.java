@@ -28,11 +28,10 @@ public class calculator {
 
             case 1:
                 System.out.println("Addition = " + (num1 + num2));
-                break;
-
+                
             case 2:
                 System.out.println("Subtraction = " + (num1 - num2));
-                break;
+                
 
             default:
                 System.out.println("Invalid choice!");
